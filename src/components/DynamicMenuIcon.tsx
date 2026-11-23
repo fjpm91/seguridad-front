@@ -3,17 +3,22 @@ import {
   Accessibility,
   AccountBalanceWallet,
   Add,
+  AddAPhoto,
   AddCircle,
   AddPhotoAlternate,
+  Alarm,
   Android,
   Apple,
   Apps,
   Archive,
+  AssignmentInd,
+  AssignmentReturn,
   AttachFile,
   Backup,
   Block,
   Bolt,
   Bookmark,
+  BugReport,
   Build,
   Business,
   CalendarMonth,
@@ -28,8 +33,11 @@ import {
   ContentPaste,
   Extension,
   Home,
+  Input,
   Lock,
+  Output,
   PeopleAlt,
+  Print,
   WebStories,
 } from "@mui/icons-material";
 
@@ -133,6 +141,30 @@ export const DynamicMenuIcon = ({ icon }: Props) => {
 
     case "WebStories":
       return <WebStories />;
+
+    case "AddAPhoto":
+      return <AddAPhoto />;
+
+    case "Print":
+      return <Print />;
+
+    case "Alarm":
+      return <Alarm />;
+
+    case "AssignmentInd":
+      return <AssignmentInd />;
+
+    case "BugReport":
+      return <BugReport />;
+
+    case "Output":
+      return <Output />;
+
+    case "Input":
+      return <Input />;
+
+    case "AssignmentReturn":
+      return <AssignmentReturn />;
 
     default:
       return <Home />;

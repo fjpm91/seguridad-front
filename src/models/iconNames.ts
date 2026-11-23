@@ -31,4 +31,12 @@ export const IconNames = [
   { name: "Lock" },
   { name: "PeopleAlt" },
   { name: "WebStories" },
+  { name: "AddAPhoto" },
+  { name: "Print" },
+  { name: "Alarm" },
+  { name: "AssignmentInd" },
+  { name: "BugReport" },
+  { name: "Output" },
+  { name: "Input" },
+  { name: "AssignmentReturn" },
 ];
